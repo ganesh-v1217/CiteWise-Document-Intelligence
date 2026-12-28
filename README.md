@@ -5,7 +5,7 @@ Ask questions across searchable PDFs. CiteWise retrieves passages locally, then 
 ## Start in your existing Jupyter environment
 
 1. Extract the entire ZIP into a new folder. No previous project files are needed.
-2. Open **Start_Here.ipynb** inside the extracted project folder in Jupyter. Choose **Python (DocuMind)** and run the one code cell with Shift+Enter.
+2. Open **Start_Here.ipynb** inside the extracted project folder in Jupyter. Choose **Python (DocuMind)** and run the last code cell with Shift+Enter.
 3. Use the new browser tab or click the printed address. The launcher starts at port 8521 and skips occupied ports, so an older app on 8501 can stay open.
 4. Enter your existing key in **Gemini API key** in the sidebar and press Enter, or use a private .env file. Leave **Use Gemini automatically** on.
 5. Choose **Explore sample PDFs**. Ask the questions below one at a time. Look for **Gemini answer** above each generated reply. A **Local fallback** label means you are reading extracted evidence instead.
