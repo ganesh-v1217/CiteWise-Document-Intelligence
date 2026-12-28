@@ -1,11 +1,11 @@
-"""DocuMind • Gemini PDF question answering with local fallback."""
+"""CiteWise • Gemini PDF question answering with local fallback."""
 import os
 import time
 import streamlit as st
 from search import ROOT, Collection, get_encoder, samples, UNKNOWN
 from generation import enhance
 
-st.set_page_config(page_title='DocuMind | Reading room',page_icon='📖',layout='wide')
+st.set_page_config(page_title='CiteWise | Reading room',page_icon='📖',layout='wide')
 st.markdown("""<style>
 .block-container{max-width:1030px;padding-top:3.8rem;padding-bottom:5rem}
 h1{letter-spacing:-1.6px} .eyebrow{font-size:.76rem;color:#087466;font-weight:700;letter-spacing:2px}
@@ -47,7 +47,7 @@ default_key=(settings.get('GEMINI_API_KEY') or os.getenv('GEMINI_API_KEY','')).s
 model=settings.get('GEMINI_MODEL') or 'gemini-3.1-flash-lite'
 
 with st.sidebar:
-    st.markdown('## ◩  DocuMind')
+    st.markdown('## ◩  CiteWise')
     st.caption('YOUR COLLECTION')
     files=st.file_uploader('Choose searchable PDFs',type=['pdf'],accept_multiple_files=True,key=f'files{s.revision}')
     st.caption('6 files · 30 MB combined · 250 pages')
