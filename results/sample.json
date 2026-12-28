@@ -1,0 +1,503 @@
+{
+  "summary": {
+    "mode": "MiniLM \u00b7 FAISS",
+    "questions": 24,
+    "first_page": 24,
+    "phrase_hits": 22,
+    "paired_questions": 8,
+    "both_pages": 8,
+    "median_ms": 5.65
+  },
+  "rows": [
+    {
+      "question": "By what time must I pay to get an order shipped today?",
+      "file": "Orders.pdf",
+      "page": 1,
+      "phrase": "2 PM",
+      "excerpt": "Orders paid before 2 PM on weekdays leave the warehouse the same day. [1]",
+      "ms": 6.81,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "When does a purchase placed on Friday night get packed?",
+      "file": "Orders.pdf",
+      "page": 1,
+      "phrase": "Monday",
+      "excerpt": "A Friday evening purchase is normally packed on Monday morning. [1]",
+      "ms": 6.93,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "What minimum spend qualifies for free delivery?",
+      "file": "Orders.pdf",
+      "page": 2,
+      "phrase": "800",
+      "excerpt": "Standard delivery is free for a basket worth at least 800 rupees after discounts. [1]",
+      "ms": 5.81,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How much does express shipping cost?",
+      "file": "Orders.pdf",
+      "page": 2,
+      "phrase": "140",
+      "excerpt": "Express shipping costs 140 rupees regardless of basket value. [1]",
+      "ms": 5.31,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How long after paying can I edit my delivery address?",
+      "file": "Orders.pdf",
+      "page": 3,
+      "phrase": "20 minutes",
+      "excerpt": "Open the order and choose Change address before the edit window closes. [1]",
+      "ms": 7.46,
+      "correct_page": true,
+      "contains_phrase": false
+    },
+    {
+      "question": "Where can the courier hold a parcel after dispatch?",
+      "file": "Orders.pdf",
+      "page": 3,
+      "phrase": "local depot",
+      "excerpt": "Ask the courier to hold the parcel at its local depot for collection. [1]",
+      "ms": 5.09,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "When must I report a parcel marked delivered that never arrived?",
+      "file": "Orders.pdf",
+      "page": 4,
+      "phrase": "48 hours",
+      "excerpt": "If tracking says delivered but the package is missing, report it within 48 hours. [1]",
+      "ms": 6.56,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How long does an investigation of a missing package take?",
+      "file": "Orders.pdf",
+      "page": 4,
+      "phrase": "five working days",
+      "excerpt": "If tracking says delivered but the package is missing, report it within 48 hours. [1]",
+      "ms": 8.45,
+      "correct_page": true,
+      "contains_phrase": false
+    },
+    {
+      "question": "How many days after delivery can I return an unused item?",
+      "file": "Returns.pdf",
+      "page": 1,
+      "phrase": "14 calendar days",
+      "excerpt": "Unused items in original packaging may be returned within 14 calendar days of delivery. [1]",
+      "ms": 7.24,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "Can I return personalised goods just because I changed my mind?",
+      "file": "Returns.pdf",
+      "page": 1,
+      "phrase": "excluded",
+      "excerpt": "Personalised items are excluded from change-of-mind returns. [1]",
+      "ms": 5.35,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How soon is a pickup booked after return approval?",
+      "file": "Returns.pdf",
+      "page": 2,
+      "phrase": "three working days",
+      "excerpt": "A return pickup is scheduled within three working days after approval. [1]",
+      "ms": 5.09,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "What should I do if the return courier misses the visit?",
+      "file": "Returns.pdf",
+      "page": 2,
+      "phrase": "Reschedule",
+      "excerpt": "If the return courier misses the scheduled visit, use the Reschedule button in the returns portal. [1]",
+      "ms": 5.81,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How long will my card refund take after inspection?",
+      "file": "Returns.pdf",
+      "page": 3,
+      "phrase": "seven business days",
+      "excerpt": "Card refunds usually appear within seven business days after inspection. [1]",
+      "ms": 5.42,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How quickly is my store wallet credited after a refund?",
+      "file": "Returns.pdf",
+      "page": 3,
+      "phrase": "six hours",
+      "excerpt": "Store wallet refunds appear within six hours after inspection. [1]",
+      "ms": 5.53,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "What is the deadline to report damage in transit?",
+      "file": "Returns.pdf",
+      "page": 4,
+      "phrase": "72 hours",
+      "excerpt": "Report transit damage within 72 hours of receipt. [1]",
+      "ms": 5.01,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How many photographs do I need for a damaged product?",
+      "file": "Returns.pdf",
+      "page": 4,
+      "phrase": "two clear photos",
+      "excerpt": "Upload two clear photos showing the damaged product and the shipping label. [1]",
+      "ms": 5.25,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How many reward points do I earn per 100 rupees?",
+      "file": "Rewards.pdf",
+      "page": 1,
+      "phrase": "four points",
+      "excerpt": "Members receive four points for every 100 rupees spent on eligible goods. [1]",
+      "ms": 5.63,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How long after delivery are my points posted?",
+      "file": "Rewards.pdf",
+      "page": 1,
+      "phrase": "15 days",
+      "excerpt": "Points are posted 15 days after delivery. [1]",
+      "ms": 5.91,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "What minimum number of points can be redeemed?",
+      "file": "Rewards.pdf",
+      "page": 2,
+      "phrase": "200 points",
+      "excerpt": "Redeem at least 200 points at checkout. [1]",
+      "ms": 6.13,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "What fraction of a purchase can I cover with rewards?",
+      "file": "Rewards.pdf",
+      "page": 2,
+      "phrase": "30 percent",
+      "excerpt": "Members can cover up to 30 percent of an order value with points. [1]",
+      "ms": 5.16,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "What spending threshold earns Gold membership?",
+      "file": "Rewards.pdf",
+      "page": 3,
+      "phrase": "25000",
+      "excerpt": "To qualify for Gold, spend 25000 rupees in a rolling twelve-month period. [1]",
+      "ms": 5.13,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How many express delivery vouchers do Gold members get each quarter?",
+      "file": "Rewards.pdf",
+      "page": 3,
+      "phrase": "two express",
+      "excerpt": "Gold members get two express delivery vouchers per quarter. [1]",
+      "ms": 6.9,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "When do unused reward points expire?",
+      "file": "Rewards.pdf",
+      "page": 4,
+      "phrase": "12 months",
+      "excerpt": "Unused reward points expire after 12 months from the date of posting. [1]",
+      "ms": 4.17,
+      "correct_page": true,
+      "contains_phrase": true
+    },
+    {
+      "question": "How far ahead is the point expiry reminder sent?",
+      "file": "Rewards.pdf",
+      "page": 4,
+      "phrase": "10 days",
+      "excerpt": "A reminder email is sent 10 days before points expire. [1]",
+      "ms": 5.67,
+      "correct_page": true,
+      "contains_phrase": true
+    }
+  ],
+  "pairs": [
+    {
+      "question": "How long can I change my delivery address, and how long do I have to return an unused product?",
+      "expected": [
+        [
+          "Orders.pdf",
+          3
+        ],
+        [
+          "Returns.pdf",
+          1
+        ]
+      ],
+      "pages": [
+        [
+          "Orders.pdf",
+          3
+        ],
+        [
+          "Returns.pdf",
+          1
+        ],
+        [
+          "Returns.pdf",
+          2
+        ],
+        [
+          "Rewards.pdf",
+          4
+        ]
+      ],
+      "both": true
+    },
+    {
+      "question": "What does express shipping cost and how many express vouchers come with Gold?",
+      "expected": [
+        [
+          "Orders.pdf",
+          2
+        ],
+        [
+          "Rewards.pdf",
+          3
+        ]
+      ],
+      "pages": [
+        [
+          "Orders.pdf",
+          2
+        ],
+        [
+          "Rewards.pdf",
+          3
+        ],
+        [
+          "Rewards.pdf",
+          2
+        ],
+        [
+          "Rewards.pdf",
+          1
+        ]
+      ],
+      "both": true
+    },
+    {
+      "question": "Compare the deadline for a missing parcel with the deadline for reporting damage.",
+      "expected": [
+        [
+          "Orders.pdf",
+          4
+        ],
+        [
+          "Returns.pdf",
+          4
+        ]
+      ],
+      "pages": [
+        [
+          "Orders.pdf",
+          4
+        ],
+        [
+          "Returns.pdf",
+          4
+        ]
+      ],
+      "both": true
+    },
+    {
+      "question": "When does a refund reach my store wallet, and when are reward points posted?",
+      "expected": [
+        [
+          "Returns.pdf",
+          3
+        ],
+        [
+          "Rewards.pdf",
+          1
+        ]
+      ],
+      "pages": [
+        [
+          "Returns.pdf",
+          3
+        ],
+        [
+          "Rewards.pdf",
+          1
+        ],
+        [
+          "Returns.pdf",
+          2
+        ],
+        [
+          "Returns.pdf",
+          1
+        ]
+      ],
+      "both": true
+    },
+    {
+      "question": "What is the free shipping threshold and how many points do I need to redeem rewards?",
+      "expected": [
+        [
+          "Orders.pdf",
+          2
+        ],
+        [
+          "Rewards.pdf",
+          2
+        ]
+      ],
+      "pages": [
+        [
+          "Orders.pdf",
+          2
+        ],
+        [
+          "Rewards.pdf",
+          2
+        ],
+        [
+          "Rewards.pdf",
+          1
+        ],
+        [
+          "Rewards.pdf",
+          4
+        ]
+      ],
+      "both": true
+    },
+    {
+      "question": "If I pay on Friday evening, when is my order packed and how soon after approval can a return be collected?",
+      "expected": [
+        [
+          "Orders.pdf",
+          1
+        ],
+        [
+          "Returns.pdf",
+          2
+        ]
+      ],
+      "pages": [
+        [
+          "Orders.pdf",
+          1
+        ],
+        [
+          "Returns.pdf",
+          2
+        ],
+        [
+          "Orders.pdf",
+          4
+        ],
+        [
+          "Returns.pdf",
+          1
+        ]
+      ],
+      "both": true
+    },
+    {
+      "question": "How many days do I have to return unused goods and when do my reward points expire?",
+      "expected": [
+        [
+          "Returns.pdf",
+          1
+        ],
+        [
+          "Rewards.pdf",
+          4
+        ]
+      ],
+      "pages": [
+        [
+          "Returns.pdf",
+          1
+        ],
+        [
+          "Rewards.pdf",
+          4
+        ],
+        [
+          "Returns.pdf",
+          2
+        ],
+        [
+          "Returns.pdf",
+          3
+        ]
+      ],
+      "both": true
+    },
+    {
+      "question": "Can I get points for shipping fees and do personalised goods qualify for change-of-mind returns?",
+      "expected": [
+        [
+          "Rewards.pdf",
+          1
+        ],
+        [
+          "Returns.pdf",
+          1
+        ]
+      ],
+      "pages": [
+        [
+          "Rewards.pdf",
+          1
+        ],
+        [
+          "Returns.pdf",
+          1
+        ],
+        [
+          "Orders.pdf",
+          2
+        ],
+        [
+          "Rewards.pdf",
+          2
+        ]
+      ],
+      "both": true
+    }
+  ]
+}

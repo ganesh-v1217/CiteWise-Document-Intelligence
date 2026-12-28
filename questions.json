@@ -1,0 +1,146 @@
+[
+  {
+    "question": "By what time must I pay to get an order shipped today?",
+    "file": "Orders.pdf",
+    "page": 1,
+    "phrase": "2 PM"
+  },
+  {
+    "question": "When does a purchase placed on Friday night get packed?",
+    "file": "Orders.pdf",
+    "page": 1,
+    "phrase": "Monday"
+  },
+  {
+    "question": "What minimum spend qualifies for free delivery?",
+    "file": "Orders.pdf",
+    "page": 2,
+    "phrase": "800"
+  },
+  {
+    "question": "How much does express shipping cost?",
+    "file": "Orders.pdf",
+    "page": 2,
+    "phrase": "140"
+  },
+  {
+    "question": "How long after paying can I edit my delivery address?",
+    "file": "Orders.pdf",
+    "page": 3,
+    "phrase": "20 minutes"
+  },
+  {
+    "question": "Where can the courier hold a parcel after dispatch?",
+    "file": "Orders.pdf",
+    "page": 3,
+    "phrase": "local depot"
+  },
+  {
+    "question": "When must I report a parcel marked delivered that never arrived?",
+    "file": "Orders.pdf",
+    "page": 4,
+    "phrase": "48 hours"
+  },
+  {
+    "question": "How long does an investigation of a missing package take?",
+    "file": "Orders.pdf",
+    "page": 4,
+    "phrase": "five working days"
+  },
+  {
+    "question": "How many days after delivery can I return an unused item?",
+    "file": "Returns.pdf",
+    "page": 1,
+    "phrase": "14 calendar days"
+  },
+  {
+    "question": "Can I return personalised goods just because I changed my mind?",
+    "file": "Returns.pdf",
+    "page": 1,
+    "phrase": "excluded"
+  },
+  {
+    "question": "How soon is a pickup booked after return approval?",
+    "file": "Returns.pdf",
+    "page": 2,
+    "phrase": "three working days"
+  },
+  {
+    "question": "What should I do if the return courier misses the visit?",
+    "file": "Returns.pdf",
+    "page": 2,
+    "phrase": "Reschedule"
+  },
+  {
+    "question": "How long will my card refund take after inspection?",
+    "file": "Returns.pdf",
+    "page": 3,
+    "phrase": "seven business days"
+  },
+  {
+    "question": "How quickly is my store wallet credited after a refund?",
+    "file": "Returns.pdf",
+    "page": 3,
+    "phrase": "six hours"
+  },
+  {
+    "question": "What is the deadline to report damage in transit?",
+    "file": "Returns.pdf",
+    "page": 4,
+    "phrase": "72 hours"
+  },
+  {
+    "question": "How many photographs do I need for a damaged product?",
+    "file": "Returns.pdf",
+    "page": 4,
+    "phrase": "two clear photos"
+  },
+  {
+    "question": "How many reward points do I earn per 100 rupees?",
+    "file": "Rewards.pdf",
+    "page": 1,
+    "phrase": "four points"
+  },
+  {
+    "question": "How long after delivery are my points posted?",
+    "file": "Rewards.pdf",
+    "page": 1,
+    "phrase": "15 days"
+  },
+  {
+    "question": "What minimum number of points can be redeemed?",
+    "file": "Rewards.pdf",
+    "page": 2,
+    "phrase": "200 points"
+  },
+  {
+    "question": "What fraction of a purchase can I cover with rewards?",
+    "file": "Rewards.pdf",
+    "page": 2,
+    "phrase": "30 percent"
+  },
+  {
+    "question": "What spending threshold earns Gold membership?",
+    "file": "Rewards.pdf",
+    "page": 3,
+    "phrase": "25000"
+  },
+  {
+    "question": "How many express delivery vouchers do Gold members get each quarter?",
+    "file": "Rewards.pdf",
+    "page": 3,
+    "phrase": "two express"
+  },
+  {
+    "question": "When do unused reward points expire?",
+    "file": "Rewards.pdf",
+    "page": 4,
+    "phrase": "12 months"
+  },
+  {
+    "question": "How far ahead is the point expiry reminder sent?",
+    "file": "Rewards.pdf",
+    "page": 4,
+    "phrase": "10 days"
+  }
+]

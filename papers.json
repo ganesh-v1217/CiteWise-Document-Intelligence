@@ -1,0 +1,23 @@
+{
+ "1706.03762":[
+ ["Why does scaled dot product attention divide by the square root of the key dimension?",4],
+ ["What transformations does the position-wise feed-forward network apply?",5],
+ ["Why were sinusoidal positional encodings used in the Transformer?",6],
+ ["How many P100 GPUs were used for training the Transformer base model and for how long?",7],
+ ["What label smoothing value was used during Transformer training?",8],
+ ["What beam size was used for machine translation inference?",8]],
+ "1810.04805":[
+ ["How do the BERT base and large architectures compare in number of layers and attention heads?",3],
+ ["What fraction of WordPiece tokens does BERT randomly select for masked prediction?",4],
+ ["Which two corpora were used for BERT pre-training and how large were they?",5],
+ ["How does BERT represent an input pair with a classification token and separator?",4],
+ ["How did removing next sentence prediction affect BERT in its ablation study?",8],
+ ["Which masking procedures did BERT compare in the appendix?",16]],
+ "2005.11401":[
+ ["How are the query and document encoders in the dense passage retriever implemented?",3],
+ ["How was Wikipedia divided into passages for the retrieval index?",4],
+ ["What did human annotators compare in the Jeopardy question generation experiment?",5],
+ ["How did the authors measure diversity in generated outputs?",7],
+ ["How did replacing the neural retriever with BM25 affect the results in the ablation study?",8],
+ ["What generator architecture did the original retrieval augmented generation model use?",3]]
+}

@@ -1,0 +1,479 @@
+{
+  "summary": {
+    "mode": "MiniLM \u00b7 FAISS",
+    "pages": 50,
+    "chunks": 336,
+    "questions": 18,
+    "top4": 16
+  },
+  "tests": [
+    {
+      "question": "Why does scaled dot product attention divide by the square root of the key dimension?",
+      "expected": [
+        "1706.03762.pdf",
+        4
+      ],
+      "pages": [
+        [
+          "1706.03762.pdf",
+          4
+        ],
+        [
+          "1706.03762.pdf",
+          4
+        ],
+        [
+          "1706.03762.pdf",
+          4
+        ],
+        [
+          "1706.03762.pdf",
+          4
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "What transformations does the position-wise feed-forward network apply?",
+      "expected": [
+        "1706.03762.pdf",
+        5
+      ],
+      "pages": [
+        [
+          "1706.03762.pdf",
+          5
+        ],
+        [
+          "1706.03762.pdf",
+          3
+        ],
+        [
+          "1706.03762.pdf",
+          6
+        ],
+        [
+          "1706.03762.pdf",
+          5
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "Why were sinusoidal positional encodings used in the Transformer?",
+      "expected": [
+        "1706.03762.pdf",
+        6
+      ],
+      "pages": [
+        [
+          "2005.11401.pdf",
+          11
+        ],
+        [
+          "1706.03762.pdf",
+          6
+        ],
+        [
+          "1706.03762.pdf",
+          2
+        ],
+        [
+          "1706.03762.pdf",
+          3
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "How many P100 GPUs were used for training the Transformer base model and for how long?",
+      "expected": [
+        "1706.03762.pdf",
+        7
+      ],
+      "pages": [
+        [
+          "1810.04805.pdf",
+          8
+        ],
+        [
+          "1706.03762.pdf",
+          8
+        ],
+        [
+          "1706.03762.pdf",
+          7
+        ],
+        [
+          "1706.03762.pdf",
+          2
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "What label smoothing value was used during Transformer training?",
+      "expected": [
+        "1706.03762.pdf",
+        8
+      ],
+      "pages": [
+        [
+          "1706.03762.pdf",
+          8
+        ],
+        [
+          "1810.04805.pdf",
+          8
+        ],
+        [
+          "1706.03762.pdf",
+          9
+        ],
+        [
+          "1706.03762.pdf",
+          8
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "What beam size was used for machine translation inference?",
+      "expected": [
+        "1706.03762.pdf",
+        8
+      ],
+      "pages": [
+        [
+          "1706.03762.pdf",
+          9
+        ],
+        [
+          "1706.03762.pdf",
+          8
+        ],
+        [
+          "1706.03762.pdf",
+          8
+        ],
+        [
+          "1706.03762.pdf",
+          8
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "How do the BERT base and large architectures compare in number of layers and attention heads?",
+      "expected": [
+        "1810.04805.pdf",
+        3
+      ],
+      "pages": [
+        [
+          "1810.04805.pdf",
+          3
+        ],
+        [
+          "1810.04805.pdf",
+          8
+        ],
+        [
+          "1810.04805.pdf",
+          8
+        ],
+        [
+          "1810.04805.pdf",
+          6
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "What fraction of WordPiece tokens does BERT randomly select for masked prediction?",
+      "expected": [
+        "1810.04805.pdf",
+        4
+      ],
+      "pages": [
+        [
+          "1810.04805.pdf",
+          16
+        ],
+        [
+          "1810.04805.pdf",
+          4
+        ],
+        [
+          "1810.04805.pdf",
+          4
+        ],
+        [
+          "1810.04805.pdf",
+          12
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "Which two corpora were used for BERT pre-training and how large were they?",
+      "expected": [
+        "1810.04805.pdf",
+        5
+      ],
+      "pages": [
+        [
+          "1810.04805.pdf",
+          14
+        ],
+        [
+          "1810.04805.pdf",
+          4
+        ],
+        [
+          "1810.04805.pdf",
+          16
+        ],
+        [
+          "1810.04805.pdf",
+          3
+        ]
+      ],
+      "hit": false
+    },
+    {
+      "question": "How does BERT represent an input pair with a classification token and separator?",
+      "expected": [
+        "1810.04805.pdf",
+        4
+      ],
+      "pages": [
+        [
+          "1810.04805.pdf",
+          4
+        ],
+        [
+          "1810.04805.pdf",
+          4
+        ],
+        [
+          "1810.04805.pdf",
+          14
+        ],
+        [
+          "1810.04805.pdf",
+          4
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "How did removing next sentence prediction affect BERT in its ablation study?",
+      "expected": [
+        "1810.04805.pdf",
+        8
+      ],
+      "pages": [
+        [
+          "1810.04805.pdf",
+          8
+        ],
+        [
+          "1810.04805.pdf",
+          12
+        ],
+        [
+          "1810.04805.pdf",
+          14
+        ],
+        [
+          "1810.04805.pdf",
+          8
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "Which masking procedures did BERT compare in the appendix?",
+      "expected": [
+        "1810.04805.pdf",
+        16
+      ],
+      "pages": [
+        [
+          "1810.04805.pdf",
+          12
+        ],
+        [
+          "1810.04805.pdf",
+          16
+        ],
+        [
+          "1810.04805.pdf",
+          4
+        ],
+        [
+          "1810.04805.pdf",
+          3
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "How are the query and document encoders in the dense passage retriever implemented?",
+      "expected": [
+        "2005.11401.pdf",
+        3
+      ],
+      "pages": [
+        [
+          "2005.11401.pdf",
+          3
+        ],
+        [
+          "2005.11401.pdf",
+          3
+        ],
+        [
+          "2005.11401.pdf",
+          2
+        ],
+        [
+          "2005.11401.pdf",
+          4
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "How was Wikipedia divided into passages for the retrieval index?",
+      "expected": [
+        "2005.11401.pdf",
+        4
+      ],
+      "pages": [
+        [
+          "2005.11401.pdf",
+          4
+        ],
+        [
+          "2005.11401.pdf",
+          4
+        ],
+        [
+          "2005.11401.pdf",
+          2
+        ],
+        [
+          "2005.11401.pdf",
+          8
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "What did human annotators compare in the Jeopardy question generation experiment?",
+      "expected": [
+        "2005.11401.pdf",
+        5
+      ],
+      "pages": [
+        [
+          "2005.11401.pdf",
+          5
+        ],
+        [
+          "2005.11401.pdf",
+          2
+        ],
+        [
+          "2005.11401.pdf",
+          13
+        ],
+        [
+          "2005.11401.pdf",
+          6
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "How did the authors measure diversity in generated outputs?",
+      "expected": [
+        "2005.11401.pdf",
+        7
+      ],
+      "pages": [
+        [
+          "2005.11401.pdf",
+          7
+        ],
+        [
+          "2005.11401.pdf",
+          13
+        ],
+        [
+          "2005.11401.pdf",
+          7
+        ],
+        [
+          "2005.11401.pdf",
+          5
+        ]
+      ],
+      "hit": true
+    },
+    {
+      "question": "How did replacing the neural retriever with BM25 affect the results in the ablation study?",
+      "expected": [
+        "2005.11401.pdf",
+        8
+      ],
+      "pages": [
+        [
+          "1810.04805.pdf",
+          8
+        ],
+        [
+          "1810.04805.pdf",
+          14
+        ],
+        [
+          "1810.04805.pdf",
+          8
+        ],
+        [
+          "1810.04805.pdf",
+          12
+        ]
+      ],
+      "hit": false
+    },
+    {
+      "question": "What generator architecture did the original retrieval augmented generation model use?",
+      "expected": [
+        "2005.11401.pdf",
+        3
+      ],
+      "pages": [
+        [
+          "2005.11401.pdf",
+          9
+        ],
+        [
+          "2005.11401.pdf",
+          3
+        ],
+        [
+          "2005.11401.pdf",
+          7
+        ],
+        [
+          "2005.11401.pdf",
+          1
+        ]
+      ],
+      "hit": true
+    }
+  ]
+}
