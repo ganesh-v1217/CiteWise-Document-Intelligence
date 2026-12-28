@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.papers/
+*.pdf
+!sample_documents/*.pdf
